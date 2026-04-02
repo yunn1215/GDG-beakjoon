@@ -1,0 +1,562 @@
+[
+    {
+        "id": 1,
+        "level": "Bronze",
+        "title": "[Bronze] A+B",
+        "description": "두 정수 A와 B를 입력받은 다음, A+B를 출력하는 프로그램을 작성하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "1 2",
+                "expected": "3"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "level": "Bronze",
+        "title": "[Bronze] 두 수 비교하기",
+        "description": "두 정수 A와 B가 주어졌을 때, A와 B를 비교하는 프로그램을 작성하시오. (>, <, ==)",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "1 2",
+                "expected": "<"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "level": "Bronze",
+        "title": "[Bronze] 윤년 판단",
+        "description": "연도가 주어졌을 때, 윤년이면 1, 아니면 0을 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "2000",
+                "expected": "1"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "level": "Bronze",
+        "title": "[Bronze] 시험 성적 등급",
+        "description": "시험 점수를 입력받아 90~100점은 A, 80~89점은 B, 70~79점은 C, 60~69점은 D, 나머지는 F를 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "85",
+                "expected": "B"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "level": "Bronze",
+        "title": "[Bronze] 알람 시계",
+        "description": "상근이는 매일 아침 알람을 45분 일찍 설정한다. 입력된 시(H) 분(M) 보다 45분 앞선 시간을 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "10 10",
+                "expected": "9 25"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "level": "Bronze",
+        "title": "[Bronze] 주사위 세 개",
+        "description": "3개의 주사위 눈이 주어질 때, 상금을 계산하시오. (같은 눈 3개: 10000+눈*1000, 2개: 1000+눈*100, 모두 다름: 가장 큰눈*100)",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "3 3 6",
+                "expected": "1300"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "level": "Bronze",
+        "title": "[Bronze] 최소, 최대 구하기",
+        "description": "N개의 정수가 주어진다. 이때, 최솟값과 최댓값을 공백으로 구분해 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5\n20 10 35 30 7",
+                "expected": "7 35"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "level": "Bronze",
+        "title": "[Bronze] 별 찍기 1",
+        "description": "첫째 줄에는 별 1개, 둘째 줄에는 별 2개, ... N번째 줄에는 별 N개를 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "3",
+                "expected": "*\n**\n***"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "level": "Bronze",
+        "title": "[Bronze] 숫자의 합",
+        "description": "N개의 숫자가 공백 없이 쓰여있다. 이 숫자를 모두 합해서 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5\n54321",
+                "expected": "15"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "level": "Bronze",
+        "title": "[Bronze] 문자열 반복",
+        "description": "문자열 S를 입력받은 후에, 각 문자를 R번 반복해 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "3 ABC",
+                "expected": "AAABBBCCC"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "level": "Silver",
+        "title": "[Silver] 설탕 배달",
+        "description": "3kg, 5kg 봉지로 정확히 N kg을 만드는 최소 봉지 수를 구하시오. 불가능하면 -1.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "18",
+                "expected": "4"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "level": "Silver",
+        "title": "[Silver] DFS와 BFS",
+        "description": "그래프를 DFS로 탐색한 결과와 BFS로 탐색한 결과를 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "4 5 1\n1 2\n1 3\n1 4\n2 4\n3 4",
+                "expected": "1 2 4 3\n1 2 3 4"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "level": "Silver",
+        "title": "[Silver] 좌표 압축",
+        "description": "N개의 좌표를 압축한 결과를 출력하시오. (자기보다 작은 서로 다른 좌표의 개수)",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5\n2 4 -10 4 -9",
+                "expected": "2 3 0 3 1"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "level": "Silver",
+        "title": "[Silver] 스택 (기본 구현)",
+        "description": "push, pop, size, empty, top 명령을 처리하는 스택을 구현하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "7\npush 1\npush 2\ntop\nsize\nempty\npop\npop",
+                "expected": "2\n2\n0\n2\n1"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "level": "Silver",
+        "title": "[Silver] 큐 (기본 구현)",
+        "description": "push, pop, size, empty, front, back 명령을 처리하는 큐를 구현하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "3\npush 1\nfront\nback",
+                "expected": "1\n1"
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "level": "Silver",
+        "title": "[Silver] 괄호 검사 (Valid Parentheses)",
+        "description": "괄호 문자열이 올바른지 YES/NO로 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "(())())",
+                "expected": "NO"
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "level": "Silver",
+        "title": "[Silver] 영화감독 숌",
+        "description": "666이 들어가는 N번째로 작은 수를 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "2",
+                "expected": "1666"
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "level": "Silver",
+        "title": "[Silver] 나이순 정렬",
+        "description": "회원들을 나이 순, 나이가 같으면 가입한 순으로 정렬하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "3\n21 Junkyu\n21 Dohyun\n20 Sunyoung",
+                "expected": "20 Sunyoung\n21 Junkyu\n21 Dohyun"
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "level": "Silver",
+        "title": "[Silver] 회의실 배정",
+        "description": "사용할 수 있는 회의의 최대 개수를 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "1\n1 4",
+                "expected": "1"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "level": "Silver",
+        "title": "[Silver] 블랙잭",
+        "description": "N장의 카드 중 3장을 골라 M을 넘지 않으면서 M에 가장 가까운 합을 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5 21\n5 6 7 8 9",
+                "expected": "21"
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "level": "Gold",
+        "title": "[Gold] 평범한 배낭 (DP)",
+        "description": "최대 무게 K 내에서 가치의 최댓값을 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "4 7\n6 13\n4 8\n3 6\n5 12",
+                "expected": "14"
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "level": "Gold",
+        "title": "[Gold] 토마토 (BFS)",
+        "description": "모든 토마토가 익는 최소 일수를 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "6 4\n0 0 0 0 0 0\n0 0 0 0 0 0\n0 0 0 0 0 0\n0 0 0 0 0 1",
+                "expected": "8"
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "level": "Gold",
+        "title": "[Gold] 연구소 (브루트포스 + BFS)",
+        "description": "벽 3개를 세워 얻을 수 있는 안전 영역의 최대 크기를 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "4 6\n0 0 0 0 0 0\n1 0 0 0 0 2\n1 1 1 0 0 2\n0 0 0 0 0 2",
+                "expected": "9"
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "level": "Gold",
+        "title": "[Gold] 최소 비용 구하기 (다익스트라)",
+        "description": "A에서 B로 가는 최소 비용을 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5\n8\n1 2 2\n1 3 3\n1 4 1\n1 5 10\n2 4 2\n3 4 1\n3 5 1\n4 5 3\n1 5",
+                "expected": "4"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "level": "Gold",
+        "title": "[Gold] 이진 탐색 (lower bound)",
+        "description": "정렬된 배열에서 X가 처음 등장하는 위치를 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5 3\n1 2 3 3 5",
+                "expected": "2"
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "level": "Gold",
+        "title": "[Gold] 파일 합치기 (DP)",
+        "description": "모든 파일을 합치는 데 필요한 최소 비용을 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "4\n40 30 30 50",
+                "expected": "300"
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "level": "Gold",
+        "title": "[Gold] LCS (Longest Common Subsequence)",
+        "description": "두 문자열의 LCS 길이를 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "ACAYKP\nCAPCAK",
+                "expected": "4"
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "level": "Gold",
+        "title": "[Gold] 트리의 부모 찾기",
+        "description": "각 노드의 부모 노드 번호를 2번 노드부터 순서대로 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "7\n1 6\n6 3\n3 5\n4 1\n2 4\n4 7",
+                "expected": "4\n6\n1\n3\n1\n4"
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "level": "Gold",
+        "title": "[Gold] 숨바꼭질 3",
+        "description": "수빈이가 동생을 찾는 가장 빠른 시간을 구하시오. (순간이동 0초)",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5 17",
+                "expected": "2"
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "level": "Gold",
+        "title": "[Gold] 치즈 (BFS 시뮬레이션)",
+        "description": "치즈가 모두 녹아 없어지는 데 걸리는 시간을 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "8 9\n0 0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0 0\n0 1 1 0 0 0 1 1 0\n0 1 1 1 1 1 1 1 0\n0 1 1 1 1 1 1 1 0\n0 1 1 1 1 1 1 1 0\n0 0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0 0",
+                "expected": "1"
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "level": "Diamond",
+        "title": "[Diamond] Strongly Connected Component (Kosaraju / Tarjan)",
+        "description": "SCC의 개수를 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "7 9\n1 4\n4 5\n5 1\n1 6\n6 7\n2 7\n7 3\n3 7\n7 2",
+                "expected": "3"
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "level": "Diamond",
+        "title": "[Diamond] 2-SAT",
+        "description": "2-SAT 문제의 해가 존재하는지 출력하시오. (1 또는 0)",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "3 4\n1 2\n-1 2\n1 -2\n-1 -2",
+                "expected": "0"
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "level": "Diamond",
+        "title": "[Diamond] 최소 컷 (Max Flow)",
+        "description": "소스에서 싱크로의 최대 유량을 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "6 10\n1 2 16\n1 3 13\n2 3 10\n2 4 12\n3 2 4\n3 5 14\n4 3 9\n4 6 20\n5 4 7\n5 6 4",
+                "expected": "23"
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "level": "Diamond",
+        "title": "[Diamond] Dinic Algorithm",
+        "description": "디닉 알고리즘을 사용한 최대 유량.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "2 1\n1 2 100",
+                "expected": "100"
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "level": "Diamond",
+        "title": "[Diamond] 세그먼트 트리 (Lazy Propagation)",
+        "description": "구간의 합을 구하고 업데이트하는 쿼리를 처리하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5 2 2\n1 2 3 4 5\n1 3 4 6\n2 2 5",
+                "expected": "26"
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "level": "Diamond",
+        "title": "[Diamond] 펜윅 트리 (BIT)",
+        "description": "수를 변경하고 구간 합을 구하는 프로그램을 작성하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5 2 2\n1 2 3 4 5\n1 3 6\n2 2 5",
+                "expected": "20"
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "level": "Diamond",
+        "title": "[Diamond] LCA (Binary Lifting)",
+        "description": "두 노드의 가장 가까운 공통 조상을 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "15\n1 2\n1 3\n2 4\n2 5\n3 6\n3 7\n4 8\n4 9\n5 10\n5 11\n6 12\n6 13\n7 14\n7 15\n2\n6 11\n10 9",
+                "expected": "1\n2"
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "level": "Diamond",
+        "title": "[Diamond] Heavy-Light Decomposition",
+        "description": "트리 상의 경로 쿼리를 처리하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "5\n1 2\n2 3\n3 4\n4 5\n1 5",
+                "expected": "5"
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "level": "Diamond",
+        "title": "[Diamond] Convex Hull",
+        "description": "가장 바깥쪽 점들을 잇는 볼록 껍질의 점의 개수를 구하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "8\n1 1\n1 2\n1 3\n2 1\n2 2\n2 3\n3 1\n3 2",
+                "expected": "4"
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "level": "Diamond",
+        "title": "[Diamond] FFT (빠른 푸리에 변환)",
+        "description": "두 큰 수를 곱한 결과를 출력하시오.",
+        "input_desc": "표준 입력을 통해 데이터가 주어집니다.",
+        "output_desc": "정답 형식에 맞춰 표준 출력을 수행하세요.",
+        "test_cases": [
+            {
+                "input": "123 456",
+                "expected": "56088"
+            }
+        ]
+    }
+]

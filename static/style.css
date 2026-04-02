@@ -1,0 +1,108 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overflow: hidden;
+}
+
+header {
+    height: 50px;
+    background: #20232a;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+select {
+    padding: 5px;
+    border-radius: 4px;
+}
+
+#submit-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#submit-btn:hover {
+    background: #0056b3;
+}
+
+.container {
+    height: calc(100% - 50px);
+    display: flex;
+}
+
+.panel {
+    overflow-y: auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#left-panel {
+    background: #f8f9fa;
+}
+
+#right-panel {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    background: #1e1e1e;
+}
+
+#editor-container {
+    flex: 1;
+}
+
+#result-panel {
+    height: 150px;
+    background: #252526;
+    color: white;
+    padding: 10px;
+    border-top: 1px solid #333;
+    overflow-y: auto;
+}
+
+#status-display {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.gutter {
+    background-color: #eee;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    cursor: col-resize;
+}
+
+.difficulty {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.difficulty.Bronze { background: #ad5600; }
+.difficulty.Silver { background: #435f7a; }
+.difficulty.Gold { background: #ec9a00; }
+.difficulty.Diamond { background: #00b4fc; }
+
+pre {
+    background: #333;
+    padding: 10px;
+    border-radius: 4px;
+    white-space: pre-wrap;
+}

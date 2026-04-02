@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/yun/Downloads/gdgTest"
+      ]
+    },
+    "jobdonebot": {
+      "url": "https://jobdonebot.com/api/mcp",
+      "type": "sse"
+    }
+  }
+}

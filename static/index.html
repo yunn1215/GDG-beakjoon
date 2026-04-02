@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GDG Code Judge - 백준 클론</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/split.js/1.6.0/split.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.44.0/min/vs/editor/editor.main.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">GDG Code Judge</div>
+        <select id="problem-select">
+            <option value="">문제를 선택하세요</option>
+        </select>
+        <button id="submit-btn">제출</button>
+    </header>
+    
+    <div class="container split">
+        <div id="left-panel" class="panel">
+            <div id="problem-detail">
+                <h1 id="problem-title">문제를 선택해주세요</h1>
+                <div class="difficulty" id="problem-level"></div>
+                <hr>
+                <div id="problem-desc">좌측 상단에서 문제를 선택하고 코딩을 시작하세요.</div>
+                <h3>입력</h3>
+                <div id="input-desc"></div>
+                <h3>출력</h3>
+                <div id="output-desc"></div>
+            </div>
+        </div>
+        <div id="right-panel" class="panel">
+            <div id="editor-container"></div>
+            <div id="result-panel">
+                <div id="status-display">대기 중...</div>
+                <pre id="output-display"></pre>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.44.0/min/vs/loader.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
